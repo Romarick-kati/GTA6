@@ -12,3 +12,6 @@ Where to get one (free):
 Rules: the model should face forward (+Z, the normal for glTF), and each animation name should contain
 "idle", "walk" or "run" (upper/lower case does not matter). Size is automatic (about 31 game units tall).
 If the file is missing the game simply keeps the built-in character.
+
+MESHY (v18): run tools/meshy_make_hero.py (see tools/README_MESHY.txt). Files used by the game:
+   hero.glb (rigged character), hero_walk.glb, hero_run.glb, hero_idle.glb (optional animation files from the same rig).

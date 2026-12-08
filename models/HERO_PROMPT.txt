@@ -1,0 +1,5 @@
+Prompt used by tools/meshy_make_hero.py (edit freely):
+
+A realistic adult male civilian pedestrian for a modern open-world city game, early thirties, athletic average build, natural realistic face with short black hair and light stubble, detailed skin, wearing a dark grey zip-up jacket over a plain white t-shirt, dark blue slim jeans and white-soled sneakers, small wristwatch, neutral relaxed standing pose with arms slightly away from the body, full body, clean realistic PBR materials, no weapons, no hat, no props.
+
+Settings: ai_model meshy-6, pose_mode t-pose (needed for rigging), topology triangle, should_remesh true, target_polycount 15000 (light enough for a phone), PBR textures on, rig height 1.78 m.
